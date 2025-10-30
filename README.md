@@ -41,7 +41,6 @@ python main.py /path/to/folder --dry-run
 # Комбинирование опций
 python main.py /path/to/folder --by-date --dry-run
 
-
 Примеры:
 
 Исходная структура:
@@ -69,7 +68,6 @@ python main.py /path/to/folder --by-date --dry-run
  └── organizer.log
 
 После сортировки по датам:
-text
 
  messy_folder/
  ├── 2024/
