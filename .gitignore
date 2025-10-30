@@ -1,0 +1,4 @@
+dir_for_testing
+__pycache__
+.mypy_cache
+organizer.log
